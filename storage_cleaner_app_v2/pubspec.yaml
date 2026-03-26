@@ -1,0 +1,68 @@
+name: storage_cleaner
+description: Storage Cleaner - Free Space & WhatsApp Cleaner
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.4.9
+
+  # File handling
+  path_provider: ^2.1.2
+
+  # Permissions
+  permission_handler: ^11.3.0
+
+  # Ads
+  google_mobile_ads: ^4.0.0
+
+  # Notifications
+  flutter_local_notifications: ^17.1.2
+  timezone: ^0.9.3
+
+  # UI
+  google_fonts: ^6.1.0
+  confetti: ^0.7.0
+
+  # Storage info (replaces brittle Process.run 'df' call)
+  disk_space_plus: ^0.2.0
+
+  # Crypto for duplicate detection
+  crypto: ^3.0.3
+
+  # Shared preferences
+  shared_preferences: ^2.2.2
+
+  # App review
+  in_app_review: ^2.0.9
+
+  # Icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/animations/
+    - assets/images/
+    - assets/sounds/
+  # NOTE: Add Poppins font .ttf files to assets/fonts/ and uncomment below
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #       - asset: assets/fonts/Poppins-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/Poppins-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Poppins-Bold.ttf
+  #         weight: 700
